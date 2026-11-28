@@ -1,0 +1,17 @@
+[Unit]
+Description=Terminal tactile tracteur (ISOBUS + GPS + coupure de tronçons)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/terminal-tracteur-gps-
+Environment=PYTHONPATH=/home/pi/terminal-tracteur-gps-/src
+Environment=QT_QPA_PLATFORM=eglfs
+ExecStart=/usr/bin/python3 -m tracteur_terminal.ui.main --outil semoir_sulky.toml
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,19 @@
+name: ci
+
+on:
+  push:
+    branches: [main, "vibe/**"]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests unitaires
+        run: PYTHONPATH=src python3 -m unittest discover -s tests -v
+      - name: Compilation de tous les modules
+        run: python3 -m compileall -q src

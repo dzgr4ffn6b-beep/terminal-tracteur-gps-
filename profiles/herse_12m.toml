@@ -1,0 +1,12 @@
+[outil]
+type = "herse"
+nom = "Herse (dragueuse) 12 m"
+largeur_m = 12.0
+nb_sections = 6
+distance_attelage_m = 3.0
+
+[tramline]
+active = false
+
+[retrofit]
+relais_sections = ["gpio17", "gpio27", "gpio22", "gpio23", "gpio24", "gpio25"]

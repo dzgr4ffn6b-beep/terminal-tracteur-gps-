@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracteur-terminal"
+version = "0.1.0"
+description = "Terminal tactile DIY pour tracteurs : guidage GPS (AB/RTK), coupure de tronçons, jalonnage tramline et bus ISOBUS"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+ui = ["PySide6>=6.6"]
+serial = ["pyserial>=3.5"]
+can = ["python-can>=4.3"]
+gpio = ["gpiozero>=2.0"]
+all = ["PySide6>=6.6", "pyserial>=3.5", "python-can>=4.3", "gpiozero>=2.0"]
+
+[project.scripts]
+terminal-tracteur = "tracteur_terminal.ui.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
