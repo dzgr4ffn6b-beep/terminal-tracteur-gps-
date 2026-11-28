@@ -1,0 +1,17 @@
+[outil]
+type = "semoir"
+nom = "Semoir Sulky (jalonnage tramline)"
+largeur_m = 3.0
+nb_sections = 6
+distance_attelage_m = 4.0
+
+[tramline]
+active = true
+interval_passes = 8
+espacement_voies_m = 24.0
+largeur_voie_m = 0.75
+decalage_premiere_voie_m = 12.0
+
+[retrofit]
+relais_sections = ["gpio17", "gpio27", "gpio22", "gpio23", "gpio24", "gpio25"]
+relais_tramline = "gpio5"
