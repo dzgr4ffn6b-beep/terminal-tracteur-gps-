@@ -49,6 +49,14 @@ Détail du brochage : [docs/cablage.md](cablage.md).
 
 Schéma et consignes de sécurité : [docs/retrofit-sulky.md](retrofit-sulky.md).
 
+## Pièces imprimables en 3D
+
+Si tu as une imprimante 3D : boîtier du terminal, platine support d'écran, boîtier
+relais, support d'antenne GPS et passe-câbles sont imprimables (modèles OpenSCAD
+paramétriques dans `hardware/openscad/`, réglages et matériaux dans
+[docs/impression-3d.md](impression-3d.md)). Économie ~60–90 € sur cette BOM.
+Matériau : PETG mini, ASA recommandé en cabine (chaleur/UV) — jamais de PLA.
+
 ## Total indicatif
 
 - Version économique (M8N, écran entrée/milieu de gamme) : **~300 €**

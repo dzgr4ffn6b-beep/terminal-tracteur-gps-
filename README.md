@@ -85,6 +85,7 @@ hardware/                 notes de câblage (schémas à venir)
 - [Retrofit du semoir Sulky (commande hydraulique → électrovannes)](docs/retrofit-sulky.md)
 - [Installation sur Raspberry Pi](docs/installation.md)
 - [ISOBUS : état actuel et intégration d'une vraie pile ISO 11783-10](docs/isobus.md)
+- [Impression 3D des pièces (boîtier, supports, boîtier relais) — modèles OpenSCAD](docs/impression-3d.md)
 
 ## Feuille de route
 
